@@ -11,7 +11,7 @@
 1. Клонируйте репозиторий:
 
 ```powershell
-git clone https://github.com/falpin/TelegramTextApp.git
+git clone https://github.com/falbue/TelegramTextApp.git
 cd TelegramTextApp
 ```
 
@@ -23,17 +23,11 @@ python -m venv .venv; .\.venv\Scripts\Activate.ps1; pip install -r requirements.
 
 3. Скопируйте пример конфигурации и настройте токен бота:
 
-```powershell
-cp examples\inputs\.env .env
-# или редактируйте TelegramTextApp/template_config.json и TelegramTextApp/config.py
-```
-
-4. Запустите пример (примерный файл):
+4. Запустите пример
 
 ```powershell
 python examples\inputs\main.py
 ```
 
 ## Что дальше
-- Посмотрите `Usage.md` для более подробных сценариев.
 - Примеры находятся в папке `examples/`.
