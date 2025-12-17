@@ -63,7 +63,7 @@
 Данные, которые есть в `СПМ`:
 ```json
 {
-	"user"{},
+	"user": {},
 	"menu_name":"название_текущего_меню",
 	"bot":{},
 	"variables":{},
@@ -77,7 +77,7 @@
 ```json
 {
 	"data":10,
-	order:{
+	"order":{
 		order_id: 1,
 		username: "test"
 		}
